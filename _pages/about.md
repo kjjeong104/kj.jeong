@@ -7,8 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-# Kyeong-Jun Jeong Research Group
-
 **Computational Chemistry · Molecular Simulation · Soft Materials**
 
 Our laboratory website is currently being updated.
