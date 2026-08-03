@@ -87,6 +87,8 @@ redirect_from:
 .construction-affiliation {
   margin-top: 42px;
   color: #74808b;
+
+<!-- rebuild 2026-08-03 -->
   font-size: 0.92rem;
   line-height: 1.7;
 }
